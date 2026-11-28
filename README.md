@@ -1,2 +1,2 @@
 # Academic-Portfolio
-Academic geoinformatics portfolio showcasing GIS, remote sensing, flood-risk mapping, and spatial data analysis projects using Python and R.
+Academic and professional portfolio featuring GIS, remote sensing, spatial modelling, disaster risk assessment, environmental monitoring, and sustainable urban planning projects.
