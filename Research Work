@@ -1,54 +1,157 @@
 
-# Academic & Professional Portfolio
+<div align="center">
+
+# ACADEMIC & PROFESSIONAL PORTFOLIO
 
 ### Kazi Md. Jabed Hossain
 
-![GIS](https://img.shields.io/badge/GIS-Spatial%20Analysis-green)
-![Remote Sensing](https://img.shields.io/badge/Remote%20Sensing-Earth%20Observation-blue)
-![Research](https://img.shields.io/badge/Research-Disaster%20Risk-orange)
-![Planning](https://img.shields.io/badge/Urban%20Planning-Sustainability-teal)
+**Geospatial Analysis | Earth Observation | Disaster Risk | Urban Planning**
 
-## Overview
+![GIS](https://img.shields.io/badge/GIS-Spatial_Analysis-2E7D32?style=for-the-badge)
+![Remote Sensing](https://img.shields.io/badge/Remote_Sensing-Earth_Observation-1565C0?style=for-the-badge)
+![Research](https://img.shields.io/badge/Research-Disaster_Resilience-B71C1C?style=for-the-badge)
 
-This portfolio presents a collection of my academic research, geospatial projects, spatial modelling applications, and technical works focused on environmental monitoring, disaster risk assessment, and sustainable urban development.
+[![View Portfolio](https://img.shields.io/badge/VIEW_FULL_PORTFOLIO-PDF-800020?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./Portfolio.pdf)
 
-## View Full Portfolio
+</div>
 
-[View Academic & Professional Portfolio (PDF)](./Portfolio.pdf)
+---
 
-## Featured Projects
+## About Me
 
-| Project | Methods and Applications |
-|---|---|
-| Flood Impacts on Agriculture in Chalan Beel | SAR, Google Earth Engine, Multi-sensor Remote Sensing |
-| Sustainable Urban Expansion in Cox's Bazar (2015–2035) | LULC Change Detection, AHP, Spatial Planning |
-| Flood-Resilient Urban Planning in Dhaka | GIS, MCDA, Weighted Overlay Analysis |
-| Cyclone Storm Surge Simulation | MATLAB, Synthetic 3D Modelling |
-| Flood Risk and Community Resilience in Satkhira (Ongoing) | IPCC AR6, BRACED 3As, AHP, WLC |
-| Flood Hazard Mapping in Sunamganj | Multi-Criteria Evaluation, Spatial Analysis |
-| Land Surface Temperature Analysis of Bangladesh | MODIS, Google Earth Engine |
-| Surface Water Mapping in Assasuni | Landsat 9, NDWI, ArcGIS |
-| Hailstorm Distribution in Bangladesh | IDW Interpolation, ArcMap |
+I am a Disaster Management and Resilience graduate with research interests in geospatial analysis, Earth observation, environmental monitoring, disaster risk modelling, and sustainable urban planning.
 
-## Technical Tools
+My academic and technical projects explore how GIS, satellite remote sensing, and spatial decision-support methods can contribute to understanding environmental challenges and developing resilient communities.
 
-- ArcGIS and ArcMap
+---
+
+## Featured Research & Projects
+
+### 01. Flood Impacts on Agriculture in Chalan Beel
+
+**Study Area:** Tarash, Sirajganj, Bangladesh
+
+An integrated multi-sensor remote sensing assessment of agricultural flood exposure, inundation duration, vegetation stress, and crop recovery between 2018 and 2023.
+
+- Sentinel-1 SAR and Sentinel-2 imagery
 - Google Earth Engine
+- Flood classification and accuracy assessment
+- Agricultural exposure analysis
+- Overall flood classification accuracy: 89.2%
+
+### 02. Sustainable Urban Expansion in Cox's Bazar
+
+**Planning Horizon:** 2015–2035
+
+Spatiotemporal assessment of land use changes, built-up expansion, and suitable locations for sustainable urban development.
+
+- LULC change detection
+- Analytical Hierarchy Process (AHP)
+- Urban suitability assessment
+- Sustainable development zoning
+
+### 03. Flood-Resilient Urban Planning in Dhaka
+
+GIS-based flood susceptibility assessment integrating environmental and geographical indicators to support residential, commercial, and controlled development planning.
+
+- Multi-Criteria Decision Analysis (MCDA)
+- Weighted overlay analysis
+- Flood susceptibility mapping
+- Spatial development zoning
+
+### 04. Cyclone Storm Surge Simulation
+
+A synthetic three-dimensional MATLAB simulation demonstrating cyclone-induced storm surge and potential coastal inundation in Bangladesh.
+
 - MATLAB
-- Satellite Remote Sensing
-- Geospatial Data Processing
-- Spatial Modelling
-- Multi-Criteria Decision Analysis
+- Synthetic terrain and bathymetry
+- Coastal inundation visualization
+- Dynamic 3D simulation
+
+### 05. Flood Risk and Community Resilience in Satkhira
+
+**Status:** Ongoing Research
+
+Development of an integrated conceptual and methodological framework combining flood risk and community resilience indicators.
+
+- IPCC AR6 Risk Framework
+- BRACED 3As Resilience Framework
+- GIS and Remote Sensing
+- AHP and Weighted Linear Combination
+
+### 06. Flood Hazard Mapping in Sunamganj
+
+Spatial assessment of relative flood hazard using elevation, permanent water bodies, rainfall, and vegetation indicators.
+
+- Multi-criteria evaluation
+- Weighted overlay analysis
+- Flood hazard classification
+
+### 07. Land Surface Temperature Analysis of Bangladesh
+
+Satellite-based assessment of spatial and temporal land surface temperature variation across Bangladesh.
+
+- MODIS satellite imagery
+- Google Earth Engine
+- Thermal remote sensing
+- Time-series analysis
+
+### 08. Surface Water Mapping in Assasuni
+
+NDWI-based surface water mapping using Landsat 9 satellite imagery.
+
+- ArcGIS
+- Spectral index analysis
+- Surface water classification
+
+### 09. Hailstorm Distribution in Bangladesh
+
+Spatial analysis of historical hailstorm distribution using meteorological observations and interpolation techniques.
+
+- ArcMap
+- Inverse Distance Weighted interpolation
+- Spatial hazard mapping
+
+---
+
+## Technical Skills
+
+| Category | Tools and Methods |
+|---|---|
+| GIS | ArcGIS, ArcMap, QGIS |
+| Earth Observation | Sentinel, Landsat, MODIS |
+| Cloud Computing | Google Earth Engine |
+| Programming | Python, MATLAB |
+| Spatial Modelling | AHP, MCDA, WLC, IDW |
+| Environmental Analysis | NDVI, NDWI, EVI, LST |
+| Urban Planning | Land Suitability, LULC, Spatial Zoning |
+| Disaster Risk | Flood Mapping, Exposure Assessment, Resilience Assessment |
+
+---
 
 ## Research Interests
 
 - Geoinformatics and Earth Observation
-- Flood Risk Assessment and Modelling
-- Climate Change and Disaster Resilience
+- Flood Risk Assessment and Spatial Modelling
 - Sustainable Urban and Regional Planning
+- Climate Adaptation and Disaster Resilience
 - Environmental Monitoring
-- Spatial Decision Support Systems
 - Coastal Hazard Assessment
+- Spatial Decision Support Systems
+
+---
+
+## Full Academic Portfolio
+
+The complete portfolio contains project descriptions, methodological frameworks, geospatial maps, research findings, and technical visualizations.
+
+<div align="center">
+
+[![Open PDF](https://img.shields.io/badge/OPEN_ACADEMIC_PORTFOLIO-PDF-800020?style=for-the-badge)](./Portfolio.pdf)
+
+</div>
+
+---
 
 ## Author
 
@@ -58,8 +161,12 @@ Disaster Management and Resilience Graduate
 
 Bangladesh
 
-## Repository Purpose
+---
 
-This repository serves as an academic and professional portfolio demonstrating my research interests, technical capabilities, and practical applications of geospatial technologies.
+<div align="center">
 
-© Kazi Md. Jabed Hossain
+© 2026 Kazi Md. Jabed Hossain
+
+Academic Research • Geospatial Innovation • Sustainable Development
+
+</div>
