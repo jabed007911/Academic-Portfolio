@@ -1,110 +1,122 @@
-<div align="center">
-
 # Academic & Professional Portfolio
+**Kazi Md. Jabed Hossain** · GIS | Earth Observation | Disaster Risk | Urban Planning
+[Open full portfolio (PDF)](./Portfolio.pdf)
 
-### Kazi Md. Jabed Hossain
+## Selected projects
 
-**Geospatial Analysis | Earth Observation | Disaster Risk | Urban Planning**
+## 01. Flood impacts on agriculture in Chalan Beel
+**2018–2023 · Tarash, Sirajganj**
 
-![GIS](https://img.shields.io/badge/GIS-Spatial_Analysis-2E7D32?style=for-the-badge)
-![Remote Sensing](https://img.shields.io/badge/Remote_Sensing-Earth_Observation-1565C0?style=for-the-badge)
-![Research](https://img.shields.io/badge/Research-Disaster_Resilience-B71C1C?style=for-the-badge)
+The study reports 89.2% overall flood classification accuracy and agricultural exposure ranging from 38% in 2018 to 46% in 2020.
 
-[![View Portfolio](https://img.shields.io/badge/VIEW_FULL_PORTFOLIO-PDF-800020?style=for-the-badge)](./Portfolio.pdf)
+**Methods:** Sentinel-1 SAR, Sentinel-2, Google Earth Engine
 
-</div>
+![Flood exposure and vegetation analysis maps](./assets/project-01-1.png)
+*Flood exposure and vegetation analysis maps*
 
----
+[Full project documentation — PDF pages 2–3](./Portfolio.pdf#page=2)
 
-## About Me
+## 02. Sustainable urban expansion in Cox’s Bazar
+**2015–2026 observations · 2035 planning horizon**
 
-I am a Disaster Management and Resilience graduate with research interests in geospatial analysis, Earth observation, environmental monitoring, disaster risk modelling, and sustainable urban planning. My projects explore how GIS, satellite remote sensing, and spatial decision-support methods can contribute to resilient communities.
+Compares five land-cover snapshots and proposes priority, reserve and restricted development zones.
 
-## Featured Research & Projects
+**Methods:** LULC change detection, AHP, spatial zoning
 
-### 01. Flood Impacts on Agriculture in Chalan Beel
-**Study area:** Tarash, Sirajganj, Bangladesh (2018–2023)
+![Land cover across five dates](./assets/project-02-1.png)
+*Land cover across five dates*
 
-Multi-sensor assessment of agricultural flood exposure, inundation duration, vegetation stress, and crop recovery. The study reports 89.2% overall flood classification accuracy.
+![AHP suitability map](./assets/project-02-2.png)
+*AHP suitability map*
 
-**Methods:** Sentinel-1 SAR, Sentinel-2, Google Earth Engine, flood classification and agricultural exposure analysis.
+![Proposed expansion zones](./assets/project-02-3.png)
+*Proposed expansion zones*
 
-### 02. Sustainable Urban Expansion in Cox's Bazar
-Assessment of land use changes and built-up expansion (2015–2026), with proposed sustainable development zones for 2035.
+[Full project documentation — PDF pages 4–7](./Portfolio.pdf#page=4)
 
-**Methods:** LULC change detection, AHP, urban suitability assessment and spatial zoning.
+## 03. Flood-resilient urban planning in Dhaka
+**Dhaka District, Bangladesh**
 
-### 03. Flood-Resilient Urban Planning in Dhaka
-GIS-based flood susceptibility assessment supporting residential, commercial and controlled development planning.
+Integrates environmental indicators to identify flood susceptibility and proposed development zones.
 
-**Methods:** MCDA, AHP, weighted overlay and spatial zoning.
+**Methods:** GIS, AHP, MCDA, weighted overlay
 
-### 04. Cyclone Storm Surge Simulation
-A synthetic three-dimensional MATLAB simulation illustrating cyclone-induced storm surge and potential coastal inundation in Bangladesh.
+![Flood susceptibility](./assets/project-03-1.png)
+*Flood susceptibility*
 
-**Methods:** MATLAB, synthetic terrain and bathymetry, dynamic 3D visualization.
+![Proposed flood-resilient zoning](./assets/project-03-2.png)
+*Proposed flood-resilient zoning*
 
-### 05. Flood Risk and Community Resilience in Satkhira
-**Status:** Ongoing research. Development of an integrated conceptual and methodological framework for flood risk and community resilience assessment.
+[Full project documentation — PDF pages 8](./Portfolio.pdf#page=8)
 
-**Methods:** IPCC AR6, BRACED 3As, GIS, remote sensing, AHP and Weighted Linear Combination.
+## 04. Cyclone storm surge simulation
+**Bay of Bengal · synthetic demonstration**
 
-### 06. Flood Hazard Mapping in Sunamganj
-Relative flood hazard assessment integrating elevation, permanent water bodies, rainfall and vegetation indicators.
+Illustrates coastal inundation through a synthetic 3D model; not a calibrated forecast.
 
-**Methods:** Multi-criteria evaluation and weighted overlay.
+**Methods:** MATLAB, synthetic terrain and bathymetry
 
-### 07. Land Surface Temperature Analysis of Bangladesh
-Satellite-based assessment of spatial and temporal land surface temperature variation.
+![3D storm surge simulation](./assets/project-04-1.png)
+*3D storm surge simulation*
 
-**Methods:** MODIS, Google Earth Engine, thermal remote sensing and time-series analysis.
+[Full project documentation — PDF pages 9](./Portfolio.pdf#page=9)
 
-### 08. Surface Water Mapping in Assasuni
-NDWI-based surface water mapping using Landsat 9 satellite imagery.
+## 05. Flood risk and community resilience in Satkhira
+**Ongoing research · conceptual framework**
 
-**Methods:** ArcGIS, spectral index analysis and surface classification.
+Developed a conceptual and methodological workflow; analysis is planned, not completed.
 
-### 09. Hailstorm Distribution in Bangladesh
-Spatial analysis of historical hailstorm distribution in 2010 using meteorological observations.
+**Methods:** IPCC AR6, BRACED 3As, AHP, WLC
 
-**Methods:** ArcMap, Inverse Distance Weighted (IDW) interpolation and hazard mapping.
+![Risk and resilience workflow](./assets/project-05-1.png)
+*Risk and resilience workflow*
 
----
+[Full project documentation — PDF pages 10](./Portfolio.pdf#page=10)
 
-## Technical Skills
+## 06. Flood hazard mapping in Sunamganj
+**Sunamganj District, Bangladesh**
 
-| Category | Tools and Methods |
-|---|---|
-| GIS | ArcGIS, ArcMap, QGIS |
-| Earth Observation | Sentinel, Landsat, MODIS |
-| Cloud-based Geospatial Processing | Google Earth Engine |
-| Programming | Python, MATLAB |
-| Spatial Modelling | AHP, MCDA, WLC, IDW |
-| Environmental Analysis | NDVI, NDWI, EVI, LST |
-| Urban Planning | Land Suitability, LULC, Spatial Zoning |
-| Disaster Risk | Flood Mapping, Exposure and Resilience Assessment |
+Maps relative flood hazard using elevation, water bodies, rainfall and NDVI.
 
-## Research Interests
+**Methods:** Multi-criteria evaluation, weighted overlay
 
-- Geoinformatics and Earth Observation
-- Flood Risk Assessment and Spatial Modelling
-- Sustainable Urban and Regional Planning
-- Climate Adaptation and Disaster Resilience
-- Environmental Monitoring and Coastal Hazards
-- Spatial Decision Support Systems
+![Input layers and flood hazard map](./assets/project-06-1.png)
+*Input layers and flood hazard map*
 
-## Full Academic Portfolio
+[Full project documentation — PDF pages 11](./Portfolio.pdf#page=11)
 
-The complete portfolio contains project descriptions, methodological frameworks, geospatial maps, research findings and technical visualizations.
+## 07. Land surface temperature of Bangladesh
+**Bangladesh · satellite time series**
 
-[**Open the full academic portfolio (PDF)**](./Portfolio.pdf)
+Examines spatial and seasonal patterns of land surface temperature.
 
----
+**Methods:** MODIS, Google Earth Engine
 
-<div align="center">
+![LST map and temporal graph](./assets/project-07-1.png)
+*LST map and temporal graph*
 
-**Kazi Md. Jabed Hossain** · Bangladesh
+[Full project documentation — PDF pages 12](./Portfolio.pdf#page=12)
 
-© 2026 Kazi Md. Jabed Hossain
+## 08. Surface water mapping in Assasuni
+**Satkhira, Bangladesh**
 
-</div>
+Classifies surface conditions from open water to vegetation and dry land.
+
+**Methods:** Landsat 9, NDWI, ArcGIS
+
+![NDWI classification map](./assets/project-08-1.png)
+*NDWI classification map*
+
+[Full project documentation — PDF pages 13](./Portfolio.pdf#page=13)
+
+## 09. Hailstorm distribution in Bangladesh
+**2010 · Bangladesh**
+
+Maps historical spatial variation in hailstorm intensity using station observations.
+
+**Methods:** ArcMap, IDW interpolation
+
+![Interpolated hailstorm distribution](./assets/project-09-1.png)
+*Interpolated hailstorm distribution*
+
+[Full project documentation — PDF pages 14](./Portfolio.pdf#page=14)
