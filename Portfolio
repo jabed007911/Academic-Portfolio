@@ -1,0 +1,555 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Academic Portfolio | Kazi Md. Jabed Hossain</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+    line-height: 1.7;
+}
+
+header {
+    background: linear-gradient(135deg, #082f49, #134e4a);
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+header h2 {
+    font-weight: normal;
+}
+
+.button {
+    display: inline-block;
+    background: #0f766e;
+    color: white;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    margin: 10px;
+}
+
+nav {
+    text-align: center;
+    background: #0f172a;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+}
+
+.container {
+    max-width: 1150px;
+    margin: auto;
+    padding: 25px;
+}
+
+.project {
+    background: white;
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 12px;
+    border-left: 5px solid #0f766e;
+    box-shadow: 0 4px 15px #00000010;
+}
+
+.project h2 {
+    color: #134e4a;
+    line-height: 1.3;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit, minmax(min(100%, 350px), 1fr)
+    );
+    gap: 20px;
+    margin: 25px 0;
+}
+
+.gallery img, .gallery canvas {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    cursor: zoom-in;
+}
+
+.tag {
+    display: inline-block;
+    background: #e0f2fe;
+    color: #075985;
+    padding: 5px 12px;
+    border-radius: 5px;
+    margin: 4px;
+    font-size: 13px;
+}
+
+.result {
+    background: #ecfdf5;
+    padding: 15px;
+    border-left: 4px solid #059669;
+}
+
+footer {
+    background: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+#lightbox {
+    position: fixed;
+    inset: 0;
+    background: #000e;
+    z-index: 9999;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    cursor: zoom-out;
+}
+
+#lightbox img {
+    max-width: 95%;
+    max-height: 95vh;
+    object-fit: contain;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Academic & Professional Portfolio</h1>
+
+    <h2>Kazi Md. Jabed Hossain</h2>
+
+    <p>
+        Geospatial Analysis | Earth Observation |
+        Disaster Risk | Urban Planning
+    </p>
+
+    <a class="button" href="./Portfolio.pdf"
+       target="_blank">
+        View Full Academic Portfolio
+    </a>
+
+    <a class="button" href="#projects">
+        Explore Research Projects
+    </a>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#interests">Research Interests</a>
+</nav>
+
+<main class="container">
+
+<section class="project" id="about">
+    <h2>About Me</h2>
+
+    <p>
+        I am a Disaster Management and Resilience
+        graduate with research interests in geospatial
+        analysis, Earth observation, environmental
+        monitoring, disaster risk modelling and
+        sustainable urban planning.
+    </p>
+
+    <span class="tag">GIS</span>
+    <span class="tag">Remote Sensing</span>
+    <span class="tag">Spatial Modelling</span>
+    <span class="tag">Disaster Resilience</span>
+    <span class="tag">Urban Planning</span>
+</section>
+
+<h1 id="projects">Featured Research & Projects</h1>
+
+<div id="project-list"></div>
+
+<section class="project" id="skills">
+    <h2>Technical Skills</h2>
+
+    <span class="tag">ArcGIS</span>
+    <span class="tag">QGIS</span>
+    <span class="tag">ArcMap</span>
+    <span class="tag">Google Earth Engine</span>
+    <span class="tag">Python</span>
+    <span class="tag">MATLAB</span>
+    <span class="tag">Sentinel-1</span>
+    <span class="tag">Sentinel-2</span>
+    <span class="tag">Landsat</span>
+    <span class="tag">MODIS</span>
+    <span class="tag">AHP</span>
+    <span class="tag">MCDA</span>
+    <span class="tag">WLC</span>
+    <span class="tag">IDW</span>
+    <span class="tag">NDVI</span>
+    <span class="tag">NDWI</span>
+    <span class="tag">LULC</span>
+</section>
+
+<section class="project" id="interests">
+    <h2>Research Interests</h2>
+
+    <ul>
+        <li>Geoinformatics and Earth Observation</li>
+        <li>Flood Risk Assessment and Modelling</li>
+        <li>Sustainable Urban and Regional Planning</li>
+        <li>Climate Adaptation and Disaster Resilience</li>
+        <li>Environmental Monitoring</li>
+        <li>Coastal Hazard Assessment</li>
+        <li>Spatial Decision Support Systems</li>
+    </ul>
+</section>
+
+</main>
+
+<footer>
+    <h3>Kazi Md. Jabed Hossain</h3>
+    <p>Academic Research and Geospatial Analysis</p>
+    <p>Bangladesh | Copyright 2026</p>
+</footer>
+
+<div id="lightbox" onclick="this.style.display='none'">
+    <img id="large-image" alt="Enlarged research output">
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+
+<script>
+
+const projects = [
+
+{
+    title: "Flood Impacts on Agriculture in Chalan Beel",
+    location: "Tarash, Sirajganj | 2018–2023",
+    description: "Multi-sensor assessment of agricultural flood exposure, inundation duration, vegetation stress and crop recovery.",
+    result: "The study reports 89.2% overall flood classification accuracy. Agricultural flood exposure ranged from 38% in 2018 to 46% in 2020.",
+    methods: ["Sentinel-1 SAR", "Sentinel-2", "Google Earth Engine", "Flood Mapping"],
+    images: ["project-01-1.png"],
+    pages: [3],
+    start: 2
+},
+
+{
+    title: "Sustainable Urban Expansion in Cox’s Bazar",
+    location: "Cox’s Bazar | 2015–2035",
+    description: "Assessment of land use changes, built-up expansion and suitable locations for sustainable urban development.",
+    result: "Proposed priority expansion areas, reserve areas and restricted development zones for the 2035 planning horizon.",
+    methods: ["LULC", "AHP", "Spatial Zoning", "Urban Suitability"],
+    images: [
+        "project-02-1.png",
+        "project-02-2.png",
+        "project-02-3.png"
+    ],
+    pages: [4, 5, 6],
+    start: 4
+},
+
+{
+    title: "Flood-Resilient Urban Planning in Dhaka",
+    location: "Dhaka District, Bangladesh",
+    description: "GIS-based flood susceptibility assessment integrating elevation, slope, rainfall, drainage, land use and vegetation.",
+    result: "Spatial planning framework for residential, commercial and controlled development.",
+    methods: ["GIS", "AHP", "MCDA", "Weighted Overlay"],
+    images: [
+        "project-03-1.png",
+        "project-03-2.png"
+    ],
+    pages: [8],
+    start: 8
+},
+
+{
+    title: "Cyclone Storm Surge Simulation",
+    location: "Bay of Bengal and Bangladesh Coast",
+    description: "A synthetic three-dimensional MATLAB simulation illustrating cyclone-driven storm surge and potential coastal flooding.",
+    result: "Visualization of cyclone movement, water levels, coastal terrain and simulated inundation.",
+    methods: ["MATLAB", "3D Simulation", "Coastal Hazards"],
+    images: ["project-04-1.png"],
+    pages: [9],
+    start: 9
+},
+
+{
+    title: "Flood Risk and Community Resilience in Satkhira",
+    location: "Satkhira | Ongoing Research",
+    description: "Development of an integrated GIS-based conceptual framework for assessing flood risk and community resilience.",
+    result: "Conceptual and methodological framework developed. Spatial assessment remains in progress.",
+    methods: ["IPCC AR6", "BRACED 3As", "AHP", "WLC"],
+    images: ["project-05-1.png"],
+    pages: [10],
+    start: 10
+},
+
+{
+    title: "Flood Hazard Mapping in Sunamganj",
+    location: "Sunamganj District, Bangladesh",
+    description: "Relative flood hazard assessment using elevation, permanent water bodies, rainfall and NDVI.",
+    result: "Classification of relative flood hazard into five categories, from very low to very high.",
+    methods: ["GIS", "NDVI", "Weighted Overlay", "Hazard Mapping"],
+    images: ["project-06-1.png"],
+    pages: [11],
+    start: 11
+},
+
+{
+    title: "Land Surface Temperature Analysis",
+    location: "Bangladesh",
+    description: "Satellite-based analysis of spatial and temporal land surface temperature variations.",
+    result: "Identification of spatial temperature differences and seasonal variation.",
+    methods: ["MODIS", "Google Earth Engine", "LST", "Time Series"],
+    images: ["project-07-1.png"],
+    pages: [12],
+    start: 12
+},
+
+{
+    title: "NDWI-Based Surface Water Mapping",
+    location: "Assasuni, Satkhira",
+    description: "Landsat 9 imagery processed using NDWI to identify surface water and different land surface conditions.",
+    result: "Classification of open water, shallow water, moist surfaces and other land cover conditions.",
+    methods: ["Landsat 9", "ArcGIS", "NDWI"],
+    images: ["project-08-1.png"],
+    pages: [13],
+    start: 13
+},
+
+{
+    title: "GIS-Based Hailstorm Distribution Analysis",
+    location: "Bangladesh | 2010",
+    description: "Spatial interpolation of historical hailstorm observations using the Inverse Distance Weighted method.",
+    result: "Identification of relative hailstorm intensity zones and spatial hotspots.",
+    methods: ["ArcMap", "IDW", "Spatial Interpolation"],
+    images: ["project-09-1.png"],
+    pages: [14],
+    start: 14
+}
+
+];
+
+let pdfPromise;
+
+function getPDF() {
+
+    if (!pdfPromise) {
+
+        pdfjsLib.GlobalWorkerOptions.workerSrc =
+        "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
+
+        pdfPromise = pdfjsLib.getDocument(
+            "./Portfolio.pdf"
+        ).promise;
+
+    }
+
+    return pdfPromise;
+}
+
+function enlarge(source) {
+
+    document.getElementById("large-image").src = source;
+
+    document.getElementById("lightbox").style.display = "flex";
+
+}
+
+function loadImage(path) {
+
+    return new Promise((resolve, reject) => {
+
+        const img = new Image();
+
+        img.onload = () => resolve(img);
+
+        img.onerror = reject;
+
+        img.src = path;
+
+    });
+
+}
+
+async function showGallery(project, gallery) {
+
+    let loaded = 0;
+
+    for (const filename of project.images) {
+
+        const paths = [
+
+            "./" + filename,
+
+            "./assets/" + filename
+
+        ];
+
+        for (const path of paths) {
+
+            try {
+
+                const img = await loadImage(path);
+
+                img.alt = project.title;
+
+                img.onclick = () => enlarge(img.src);
+
+                gallery.appendChild(img);
+
+                loaded++;
+
+                break;
+
+            } catch (error) {
+
+                // Try the next image location.
+
+            }
+
+        }
+
+    }
+
+    if (loaded < project.images.length) {
+
+        try {
+
+            const pdf = await getPDF();
+
+            gallery.innerHTML = "";
+
+            for (const number of project.pages) {
+
+                const page = await pdf.getPage(number);
+
+                const viewport = page.getViewport({
+                    scale: 1.6
+                });
+
+                const canvas = document.createElement("canvas");
+
+                canvas.width = viewport.width;
+
+                canvas.height = viewport.height;
+
+                await page.render({
+
+                    canvasContext: canvas.getContext("2d"),
+
+                    viewport: viewport
+
+                }).promise;
+
+                canvas.onclick = () => enlarge(
+                    canvas.toDataURL("image/png")
+                );
+
+                gallery.appendChild(canvas);
+
+            }
+
+        } catch (error) {
+
+            if (!loaded || !gallery.children.length) {
+
+                gallery.innerHTML = `
+                    <p>
+                    Research image could not be loaded.
+                    <a href="./Portfolio.pdf#page=${project.start}">
+                    Open the original project in the PDF.
+                    </a>
+                    </p>
+                `;
+
+            }
+
+        }
+
+    }
+
+}
+
+const list = document.getElementById("project-list");
+
+projects.forEach((project, index) => {
+
+    const article = document.createElement("article");
+
+    article.className = "project";
+
+    article.innerHTML = `
+
+        <p>PROJECT ${String(index + 1).padStart(2, "0")}</p>
+
+        <h2>${project.title}</h2>
+
+        <strong>${project.location}</strong>
+
+        <p>${project.description}</p>
+
+        <div class="gallery"></div>
+
+        <div class="result">
+
+            <strong>Research Output</strong>
+
+            <p>${project.result}</p>
+
+        </div>
+
+        <p>
+
+            ${project.methods.map(method =>
+                `<span class="tag">${method}</span>`
+            ).join("")}
+
+        </p>
+
+        <a class="button"
+           href="./Portfolio.pdf#page=${project.start}"
+           target="_blank">
+
+            View Project Documentation
+
+        </a>
+
+    `;
+
+    list.appendChild(article);
+
+    showGallery(
+        project,
+        article.querySelector(".gallery")
+    );
+
+});
+
+</script>
+
+</body>
+</html>
